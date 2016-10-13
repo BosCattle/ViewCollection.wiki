@@ -1,7 +1,9 @@
-Welcome to the ViewCollection wiki!
+欢迎进入`ViewCollection`项目wiki。<br>
+这里包含了一些我个人在项目中使用和创建的自定义View,如果你喜欢，可以* star *。这些自定义View包括如下:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;It is include some custom view in personal project. for example。
-- [HeartSwipeRefreshLayout](),It is a pull to refresh viewgroup with a heart-shape.the gif image:
-
-![]()
-- 
+- [自定义Dialog]()
+- [自定义左右带有虚线的文字]()
+- [自定义心形动画]()
+- [心形下拉刷新控件]()
+- [心形仙女散花效果]()
+- [步骤指示器]()
